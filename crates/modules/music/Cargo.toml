@@ -16,7 +16,7 @@ nestly-module-sdk = { path = "../../nestly-module-sdk" }
 reqwest = { workspace = true }
 serde_json.workspace = true
 songbird = { version = "0.6", default-features = false, features = ["driver", "builtin-queue", "rustls", "tws"] }
-symphonia = { version = "0.5", default-features = false, features = ["mp3", "aac", "ogg", "isomp4", "mkv", "vorbis", "flac", "wav", "pcm"] }
+symphonia = { version = "0.6", default-features = false, features = ["mp3", "aac", "ogg", "isomp4", "mkv", "vorbis", "flac", "wav", "pcm"] }
 tokio = { workspace = true, features = ["rt-multi-thread"] }
 tracing.workspace = true
 zip = { version = "9", default-features = false, features = ["deflate"] }
